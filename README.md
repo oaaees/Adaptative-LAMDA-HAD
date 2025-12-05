@@ -35,10 +35,7 @@ pip install numpy pandas matplotlib seaborn scikit-learn
 
 ## References
 
-The `references/` folder contains the foundational academic articles that describe the theoretical framework for this project:
-
-1.  **"A New Approach for Classification of Multi-Class Problems with Few-Shot Learning"**: Describes the core Few-Shot logic and the use of fuzzy aggregation operators (GAD, HAD).
-2.  **"Fuzzy Binomial MAD"**: Details the specific mathematical formulation of the Mean Absolute Deviation used in this implementation.
+The `references/` folder contains the foundational academic articles that describe the theoretical framework for this project.
 
 These papers are essential for understanding the mathematical derivation of the formulas used in `few_shot.py`.
 
